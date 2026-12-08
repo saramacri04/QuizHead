@@ -13,16 +13,16 @@ window.QuizHead.words = {
     "Rivoluzione Francese", "Impero Romano", "Giulio Cesare", "Napoleone Bonaparte",
     "Rosa Parks", "Prima Guerra Mondiale", "Seconda Guerra Mondiale", "Guerra Fredda",
     "Caduta del Muro di Berlino", "Pipino Il Breve", "Cristoforo Colombo", "Charles Dickens", "Medioevo",
-    "Mao Zedong", "Fascismo", "Marco Polo", "Leonardo da Vinci",
+    "Fascismo", "Marco Polo", "Leonardo da Vinci",
     "Crociate", "Peste", "J.F. Kennedy", "Rivoluzione Industriale",
-    "Piano Marshall", "Risorgimento", "Napoleone",
+    "Piano Marshall", "Risorgimento",
     "11 settembre 2001", "Unità d'Italia", "Benito Mussolini", "Adolf Hitler",
-    "Resistenza partigiana", "25 Aprile", "Albert Einstein", "Hiroshima",
+    "Resistenza partigiana", "25 Aprile", "Hiroshima",
     "Neil Armstrong", "Romolo e Remo", "Mahatma Gandhi",
     "Martin Luther King", "Nelson Mandela", "Dante Alighieri", "Guerra del Vietnam",
     "Rivoluzione Russa", "Lenin", "Stalin", "Franklin D. Roosevelt", "Titanic",
     "Caccia alle streghe", "Alessandro Magno", "Potenze dell'Asse", "Martin Lutero", "Riforma Protestante",
-    "Attila", "Carlo Magno", "Sacro Romano Impero", "Big Bang",
+    "Carlo Magno", "Sacro Romano Impero",
     "Scoperta dell'America", "Papa Francesco", "Guerra dei Cent'anni",
     "Giovanna d'Arco", "Anarchia", "Colosseo", "Guerra di Troia", "Omero", "Virgilio",
     "Trattato di Versailles", "Proibizionismo", "Re Sole", "Disfatta di Caporetto", "Wolfgang Amadeus Mozart", "Ludwig van Beethoven", "Pablo Picasso", "Vincent van Gogh", "Claude Monet", "Edvard Munch"
@@ -89,20 +89,6 @@ window.QuizHead.words = {
     "Fusione nucleare", "Velocità della luce", "Onde sonore"
   ],
 
-  /* -------------------------------------------------------- informatica -- */
-  // I primi 21 termini sono gli esami del corso: restano sempre in lista.
-  informatica: [
-    "Algebra e Matematica Discreta", "Analisi Matematica",
-    "Architettura degli Elaboratori", "Logica", "Programmazione",
-    "Sistemi Operativi", "Lingua Inglese B2 (Abilità Ricettive)",
-    "Algoritmi e Strutture Dati", "Automi e Linguaggi Formali", "Basi di Dati",
-    "Calcolo Numerico", "Probabilità e Statistica", "Programmazione ad Oggetti",
-    "Reti di Calcolatori", "Cybersecurity: Principles and Practices",
-    "Metodi e Tecnologie per lo Sviluppo Software", "Ingegneria del Software",
-    "Ricerca Operativa", "Tecnologie Web", "Diritto, Informatica e Società",
-    "Paradigmi di Programmazione",
-  ],
-
   /* -------------------------------------------------------------- mimo --- */
   mimo: [
     "Fare squat", "Guidare", "Lavarsi i denti", "Suonare la chitarra", "Mescolare",
@@ -136,25 +122,45 @@ window.QuizHead.words = {
     "Set Fire to the Rain", "Someone Like You", "Skyfall", "Smack That",
     "Gimme More", "I Kissed A Girl", "Hot N Cold",
     "Teenage Dream", "Last Friday Night (T.G.I.F.)", "Firework",
-    "The One That Got Away", "California Gurls", "All I want for Christmas Is You"
+    "The One That Got Away", "California Gurls", "All I want for Christmas Is You",
+    "La Primavera (Vivaldi)", "Mamma Mia (ABBA)"
   ],
 
   /* ----------------------------------------------------------- persone --- */
   // Lista chiusa, fornita a mano: non generare né aggiungere nomi qui.
   persone: [
-    "Popular boy", "Marta", "Sara", "Granzi", "Mila", "Rav", "Ele", "Diego",
-    "Max De Leoni", "Nick Nava", "Claudio Palazzi", "Paolo Musolino",
-    "Francesco Ranzato", "Marco Zanella", "Gavazzo, Ballan, Da San Martino",
-    "Scatolina", "Shiva", "Luisa Maria Emilia Maietti", "Tullio Vardanega",
-    "Riccardo Cardin", "Ombretta Gaggi", "Il Botang", "Andrea Fistarol",
-    "Ragazzo cappellino", "Tipa del ragazzo con il cappellino",
-    "Bene sorella Mila", "Carlotta sorella Mila", "Bumba", "Luciano Bellet",
-    "Aurora Borsoi", "Clara Vicari", "Davide Faccio (Casarin)",
-    "Vassallo/Valvassore", "Matteo Mattia M&M's (Gold)", "Marino Marini",
-    "PAOLO FUOCO", "Sara ex Granzi", "Francesco Gabbani", "Alfonso Signorini",
+    "Tommy", "Paoletto", "Sebi", "Giovanni", "Marta", "Diego", "Shiva",
+    "Marino Marini", "Claudio (l'AI)",
 
-    // Personaggi pubblici (cronaca e politica).
-    "Berlusconi", "Salvini", "Schlein", "P Diddy", "Epstein", "Bossetti",
-    "Yara Gambirasio", "Filippo Turetta", "Trump"
+    // Personaggi pubblici.
+    "Francesco Gabbani", "Alfonso Signorini", "Gerry Scotti", "Kimi Antonelli",
+    "Sfera Ebbasta", "Berlusconi", "Salvini", "Schlein", "P Diddy", "Epstein",
+    "Bossetti", "Yara Gambirasio", "Filippo Turetta", "Trump"
+  ],
+
+  /* --------------------------------------------------- ex utenti gmail --- */
+  // Le nostre cose: battute e ricordi del gruppo.
+  gmail: [
+    "Karaoke", "Walkie talkie", "Gin tonic", "Campari", "Compagni di corso",
+    "Briscola", "Tressette", "Non siamo nello stesso corso", "Il telefono di Tommy",
+    "Il cinese", "Salvatore Aranzulla", "Spada laser di Diego", "Il letto di Diego",
+    "Paoletto_bulletto", "Tortiera", "Spotify Wrapped", "Elettrochimica", "Gass"
+  ],
+
+  /* ------------------------------------------------------------ luoghi --- */
+  luoghi: [
+    "Berlino", "Amsterdam", "Portello", "Divi", "Alibi", "Mercolegin",
+    "Mensa Piovego", "Melette", "Colli Euganei"
+  ],
+
+  /* ------------------------------------------------------------- sport --- */
+  sport: [
+    "Pallavolo", "Tennis", "Basket", "Calcio", "Bowling", "Biliardo",
+    "Pattinaggio sul ghiaccio"
+  ],
+
+  /* -------------------------------------------------------------- film --- */
+  film: [
+    "Suicide Squad", "Doomsday", "Mary Poppins", "Quasi amici"
   ]
 };

@@ -17,9 +17,12 @@
     { id: 'scienze',     label: 'Scienze',     icon: '🔬' },
     { id: 'canzoni',     label: 'Canzoni',     icon: '🎵' },
     { id: 'mimo',        label: 'Mimo',        icon: '🎭' },
-    { id: 'informatica', label: 'Informatica', icon: '💻' },
-    // Categoria "di casa": nomi di persone che conosciamo, forniti a mano.
-    { id: 'persone',     label: 'Persone',     icon: '👥' }
+    { id: 'sport',       label: 'Sport',       icon: '⚽' },
+    { id: 'film',        label: 'Film',        icon: '🎬' },
+    { id: 'luoghi',      label: 'Luoghi',      icon: '📍' },
+    // Categorie "di casa": persone che conosciamo e cose del gruppo.
+    { id: 'persone',     label: 'Persone',     icon: '👥' },
+    { id: 'gmail',       label: 'Ex utenti gmail', icon: '📧' }
   ];
 
   var STORAGE_KEY = 'quizhead:setup';
