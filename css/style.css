@@ -99,7 +99,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
 
 .hero__mark {
   display: block;
-  width: clamp(104px, 32vw, 156px);
+  width: clamp(150px, 48vw, 220px);
   height: auto;
   margin: 0 auto 10px;
   /* alone viola: stacca il disco dallo sfondo, che è quasi dello stesso colore */
@@ -812,7 +812,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
 
 @media (max-height: 520px) and (orientation: landscape) {
   .hero { margin-bottom: 14px; }
-  .hero__mark { width: 72px; margin-bottom: 4px; }
+  .hero__mark { width: 110px; margin-bottom: 4px; }
   .hero__logo { font-size: 2rem; }
   .card { padding: 14px; }
 }
